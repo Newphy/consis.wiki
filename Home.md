@@ -117,4 +117,4 @@ public class BonusNotifyImpl implements BonusNotify{
 ```
 
 ## 流程序列图
-![序列图](images/seq.png)
+![序列图](images/seq2.png)
